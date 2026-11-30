@@ -26,3 +26,7 @@ dist/
 
 # Docker Compose secrets
 .env
+
+# Local only - never commit
+netfree.crt
+_old_local_files/
